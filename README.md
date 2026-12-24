@@ -18,7 +18,7 @@ them there.
 
 ## Requirements
 
-- Python 3.9 or later and the `requests` package
+- Python 3.11 or later and the `requests` package
 - A UniFi console running UniFi Protect, reachable on your network
 - A **local** UniFi OS user with admin rights in Protect. A UI.com cloud account
   with two-factor sign-in won't work. Create a local admin under UniFi OS →
